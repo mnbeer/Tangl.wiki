@@ -14,8 +14,8 @@ Let's start with classes defined in README.md, but without tangling PersonViewMo
 
     class PersonViewModel
     {
-      
-        [Tangl("Example.Domain.Person.PersonId")]
+        // Comment out the Tangl so it is not in use
+        // [Tangl("Example.Domain.Person.PersonId")]
         public int PersonId { get; set; }
         public Address HomeAddress { get; set; }
     }

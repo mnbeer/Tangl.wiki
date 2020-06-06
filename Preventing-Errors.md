@@ -1,6 +1,6 @@
 # How does a tangl prevent errors?
 
-Let's start with classes defined in README.md, but without tangling PersonViewModel.PersonId to Person.PersonId.
+Let's start with classes defined in [README.md](https://github.com/mnbeer/Tangl#what-is-a-tangl), but without tangling PersonViewModel.PersonId to Person.PersonId.
 
 ```
 
